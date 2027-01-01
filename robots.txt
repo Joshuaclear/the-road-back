@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joshuaclear.github.io/the-road-back/sitemap.xml
